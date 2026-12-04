@@ -5,9 +5,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const jokeParts: string[] = [
-  "Our AI notetaker attended 214 meetings this quarter,",
-  "so HR promoted it",
-  "and gave the rest of us its action items.",
+  "HR swore the suggestion box was emptied by an outside firm,",
+  "then my manager Dana held my card up",
+  "and asked why I dot my i's with hearts.",
 ];
 
 const joke: string = jokeParts.join(" ");
